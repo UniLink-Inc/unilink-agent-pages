@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.0] - 2026-12-02
+
+### Changed
+- Retired. SKILL.md now points to https://unilink.us/api/agents/skill.md; the repository is archived.
+
 ## [1.0.0] - 2026-03-13
 
 ### Added
